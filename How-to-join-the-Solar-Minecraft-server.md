@@ -15,7 +15,7 @@
 
 <img src ="https://github.com/en4395/Solar_Documentation/blob/main/Client_Setup/Client_Setup_5.PNG" width=550>
 
-6. Drag and drop (or move) the [mod .jar file](https://github.com/en4395/Solar_Minecraft/tree/main/mod) into the `mods` directory 
+6. Drag and drop (or move) the [mod (.jar) file](https://github.com/en4395/Solar_Minecraft/releases) into the `mods` directory 
 
 <img src ="https://github.com/en4395/Solar_Documentation/blob/main/Client_Setup/Client_Setup_6.PNG" width=550>
 
