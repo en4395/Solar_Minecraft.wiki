@@ -5,11 +5,11 @@
 
 3. Choose "Minecraft Version" `1.20.2` and "Game Type" `Forge`. Click create. 
 
-<img src ="https://github.com/en4395/Solar_Documentation/blob/main/Client_Setup/Client_Setup_2.PNG" width=550>
+<img src ="https://github.com/en4395/Solar_Minecraft/blob/updating-wiki/docs/assets/CreateNewProfile.png" width=550>
 
 4. On the options button, click `Open Folder`. This will open the modpack's directory in your file explorer.
 
-<img src ="https://github.com/en4395/Solar_Documentation/blob/main/Client_Setup/Client_Setup_4.PNG" width=550>
+<img src ="https://github.com/en4395/Solar_Minecraft/blob/updating-wiki/docs/assets/AddingMods.png" width=550>
 
 5. In your file explorer, open the `mods` directory. 
 
